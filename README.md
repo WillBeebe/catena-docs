@@ -5,6 +5,12 @@ Archived long-form documentation, historical phase plans/runs, and audit records
 > [!NOTE]
 > Relative links inside archived files refer to paths in their originating repository unless otherwise updated.
 
+## Designs for implementation
+
+| Source repository | Design | Implementation handoff |
+| --- | --- | --- |
+| [Ada](https://github.com/WillBeebe/ada) | [Sui: Ada's persistent self-model](ada/sui/README.md) — seven faculties, model-independent continuity and a strict separation between description and authority. | [Protocol](ada/sui/protocol.md) · [Conformance](ada/sui/conformance.md) · [Swarm runbook](ada/sui/handoff.md) · [Task graph](ada/sui/tasks.json) |
+
 ## Contents
 
 | Directory | Source repository | Migrated documents |
