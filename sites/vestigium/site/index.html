@@ -65,7 +65,7 @@ Keep a graph of claims and their evidence. When evidence changes or expires, mar
 
 ## Get Vestigium
 
-Use Git and Go 1.26 or newer. Vestigium uses only the standard library.
+Use Git and Go 1.27 or newer. Vestigium uses only the standard library.
 
 ```sh
 git clone https://github.com/WillBeebe/vestigium.git
@@ -319,7 +319,7 @@ Vestigium records digests and dependencies. Claims are not signed in this milest
   </div>
   <div class="folio between"><h2>Run it locally</h2><span class="eyebrow interactive folio-step">Step 01 of 03</span></div>
   <nav class="chapters interactive" aria-label="Getting started"><a href="#guide/start"><i>01</i>Get Vestigium</a><a href="#guide/demo"><i>02</i>Run the demo</a><a href="#guide/revise"><i>03</i>Revise a claim</a></nav>
-  <div class="chapters-body"><article data-chapter="start"><p>Use Git and Go 1.26 or newer. Vestigium uses only the standard library.</p><div class="commands"><pre><code>git clone https://github.com/WillBeebe/vestigium.git
+  <div class="chapters-body"><article data-chapter="start"><p>Use Git and Go 1.27 or newer. Vestigium uses only the standard library.</p><div class="commands"><pre><code>git clone https://github.com/WillBeebe/vestigium.git
 cd vestigium</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more interactive" href="#guide/demo">Run the demo →</a></article><article data-chapter="demo"><p>The demo persists and reopens a graph, revises <code>src-api-spec</code> and shows two dependents going stale while an unrelated claim stays fresh.</p><div class="commands"><pre><code>go run ./cmd/vestigium demo</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more interactive" href="#guide/revise">Revise a claim →</a></article><article data-chapter="revise"><p>With <code>api-spec</code>, <code>auth-policy</code> and <code>deploy-gate</code> added to <code>memory.json</code>, revise the claim at the top and list what went stale. <a href="https://github.com/WillBeebe/vestigium#2-managing-your-own-graph-file" target="_blank" rel="noopener">Add the three claims first ↗</a></p><div class="commands"><pre><code>go run ./cmd/vestigium revise \
   -file ./memory.json \
   -id api-spec \
@@ -327,7 +327,7 @@ cd vestigium</code></pre><button class="small interactive" type="button" data-co
   -sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 \
   -at 2026-12-13T12:30:00Z
 go run ./cmd/vestigium stale -file ./memory.json -at 2026-12-13T12:30:00Z</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more" href="#inspector/auth">Inspect the trace →</a></article></div>
-  <div class="foot between"><span>Go 1.26+ · standard library only</span><a href="https://github.com/WillBeebe/vestigium" target="_blank" rel="noopener">Read the README ↗</a></div>
+  <div class="foot between"><span>Go 1.27+ · standard library only</span><a href="https://github.com/WillBeebe/vestigium" target="_blank" rel="noopener">Read the README ↗</a></div>
   <div class="notes"><details><summary>How do I add a claim?</summary><p>Pass an ID, a statement, an evidence digest, an author, a confidence and an expiry. List upstream claims with <code>-deps</code>. The file is created on the first <code>add</code>.</p><div class="commands"><pre><code>go run ./cmd/vestigium add \
   -file ./memory.json \
   -id auth-policy \

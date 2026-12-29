@@ -65,7 +65,7 @@ Compare two independently signed builds of the same source and recipe, and tell 
 
 ## Get Speculum
 
-Use Git and Go 1.26 or newer.
+Use Git and Go 1.27 or newer.
 
 ```sh
 git clone https://github.com/WillBeebe/speculum.git
@@ -361,14 +361,14 @@ Speculum never executes commands, shell scripts or build tools. Pin each builder
   </div>
   <div class="folio between"><h2>Run it locally</h2><span class="eyebrow interactive folio-step">Step 01 of 03</span></div>
   <nav class="chapters interactive" aria-label="Getting started"><a href="#guide/start"><i>01</i>Get Speculum</a><a href="#guide/demo"><i>02</i>Run the demo</a><a href="#guide/compare"><i>03</i>Compare two builds</a></nav>
-  <div class="chapters-body"><article data-chapter="start"><p>Use Git and Go 1.26 or newer.</p><div class="commands"><pre><code>git clone https://github.com/WillBeebe/speculum.git
+  <div class="chapters-body"><article data-chapter="start"><p>Use Git and Go 1.27 or newer.</p><div class="commands"><pre><code>git clone https://github.com/WillBeebe/speculum.git
 cd speculum</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more interactive" href="#guide/demo">Run the demo →</a></article><article data-chapter="demo"><p>The demo creates temporary identities, a recipe and artifacts, runs its checks, deletes its temporary directory and prints one <code>agent-report/v1</code> object.</p><div class="commands"><pre><code>go run ./cmd/speculum demo</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more interactive" href="#guide/compare">Compare two builds →</a></article><article data-chapter="compare"><p>After two builders attest their own binaries, compare both attestations and both files against pinned public keys. Expect exit 0 and a verdict of <code>reproduced</code>. The README walks through key generation and attestation. <a href="https://github.com/WillBeebe/speculum#realistic-reproducible-go-build-walkthrough" target="_blank" rel="noopener">Follow the walkthrough ↗</a></p><div class="commands"><pre><code>go run ./cmd/speculum compare \
   --attestation-a &quot;$WORK/attest-a.json&quot; --key-a &quot;$WORK/builder-a.public.json&quot; \
   --attestation-b &quot;$WORK/attest-b.json&quot; --key-b &quot;$WORK/builder-b.public.json&quot; \
   --artifact-a &quot;$WORK/speculum-a&quot; --artifact-b &quot;$WORK/speculum-b&quot; \
   --require-files --expect-source &quot;$SRC_REV&quot; \
   --expect-recipe-file &quot;$WORK/recipe.txt&quot; --pretty</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more" href="#inspector/a">Inspect the comparison →</a></article></div>
-  <div class="foot between"><span>Go 1.26+ · uses Nexum identities</span><a href="https://github.com/WillBeebe/speculum" target="_blank" rel="noopener">Read the README ↗</a></div>
+  <div class="foot between"><span>Go 1.27+ · uses Nexum identities</span><a href="https://github.com/WillBeebe/speculum" target="_blank" rel="noopener">Read the README ↗</a></div>
   <div class="notes"><details><summary>How do I make a build reproducible?</summary><p>The walkthrough builds the CLI twice with deterministic Go flags. Record the recipe in a file. Speculum hashes it and never runs it.</p><div class="commands"><pre><code>WORK=$(mktemp -d)
 CGO_ENABLED=0 go build -trimpath -buildvcs=false -ldflags=&quot;-buildid=&quot; \
   -o &quot;$WORK/speculum-a&quot; ./cmd/speculum</code></pre><button class="small interactive" type="button" data-copy>Copy</button></div></details><details><summary>What do the exit codes mean?</summary><p>0 is <code>reproduced</code>. 2 is <code>signed_mismatch</code>: both signatures are valid and the artifacts differ. 1 is <code>unverifiable</code>.</p></details></div>

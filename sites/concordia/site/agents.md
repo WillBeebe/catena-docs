@@ -7,7 +7,7 @@ Each lab signs only a count and a sum. Concordia verifies every summary against 
 
 ## Get Concordia
 
-Use Git and Go 1.26 or newer. Concordia uses only the standard library.
+Use Git and Go 1.27 or newer. Concordia uses only the standard library.
 
 ```sh
 git clone https://github.com/WillBeebe/concordia.git

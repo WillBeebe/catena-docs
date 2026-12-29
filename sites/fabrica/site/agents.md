@@ -9,7 +9,7 @@ Reserve CPU, memory and accelerators for a bounded time, check the budget and re
 
 ## Get Fabrica
 
-Use Git and Go 1.26 or newer. Fabrica uses only the standard library and runs offline.
+Use Git and Go 1.27 or newer. Fabrica uses only the standard library and runs offline.
 
 ```sh
 git clone https://github.com/WillBeebe/fabrica.git

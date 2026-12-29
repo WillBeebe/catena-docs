@@ -9,7 +9,7 @@ Keep a graph of claims and their evidence. When evidence changes or expires, mar
 
 ## Get Vestigium
 
-Use Git and Go 1.26 or newer. Vestigium uses only the standard library.
+Use Git and Go 1.27 or newer. Vestigium uses only the standard library.
 
 ```sh
 git clone https://github.com/WillBeebe/vestigium.git
