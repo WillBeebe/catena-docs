@@ -62,7 +62,7 @@ Each lab signs only a count and a sum. Concordia verifies every summary against 
 
 ## Get Concordia
 
-Use Git and Go 1.26 or newer. Concordia uses only the standard library.
+Use Git and Go 1.27 or newer. Concordia uses only the standard library.
 
 ```sh
 git clone https://github.com/WillBeebe/concordia.git
@@ -358,7 +358,7 @@ Concordia computes exact counts and sums and provides no differential privacy. P
   </div>
   <div class="folio between"><h2>Run it locally</h2><span class="eyebrow interactive folio-step">Step 01 of 03</span></div>
   <nav class="chapters interactive" aria-label="Getting started"><a href="#guide/start"><i>01</i>Get Concordia</a><a href="#guide/demo"><i>02</i>Run the demo</a><a href="#guide/aggregate"><i>03</i>Aggregate two labs</a></nav>
-  <div class="chapters-body"><article data-chapter="start"><p>Use Git and Go 1.26 or newer. Concordia uses only the standard library.</p><div class="commands"><pre><code>git clone https://github.com/WillBeebe/concordia.git
+  <div class="chapters-body"><article data-chapter="start"><p>Use Git and Go 1.27 or newer. Concordia uses only the standard library.</p><div class="commands"><pre><code>git clone https://github.com/WillBeebe/concordia.git
 cd concordia</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more interactive" href="#guide/demo">Run the demo →</a></article><article data-chapter="demo"><p>The demo runs a three-lab study with cohorts of 5, 15 and 30, and checks all six integrity guards. It prints one <code>agent-report/v1</code> object.</p><div class="commands"><pre><code>go run ./cmd/concordia demo</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more interactive" href="#guide/aggregate">Aggregate two labs →</a></article><article data-chapter="aggregate"><p>With a study file, a pinned keyring and one signed summary per lab, aggregate with explicit policy floors. <a href="https://github.com/WillBeebe/concordia#real-file-workflow-keygen-study-digest-summarize-verify-summary-aggregate" target="_blank" rel="noopener">Create the files first ↗</a></p><div class="commands"><pre><code>go run ./cmd/concordia aggregate \
   --study study.json \
   --keyring keyring.json \
@@ -366,7 +366,7 @@ cd concordia</code></pre><button class="small interactive" type="button" data-co
   --min-samples 5 \
   --out aggregate.json \
   lab-alpha.summary.json lab-beta.summary.json</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more" href="#inspector/alpha">Inspect the study →</a></article></div>
-  <div class="foot between"><span>Go 1.26+ · standard library only</span><a href="https://github.com/WillBeebe/concordia" target="_blank" rel="noopener">Read the README ↗</a></div>
+  <div class="foot between"><span>Go 1.27+ · standard library only</span><a href="https://github.com/WillBeebe/concordia" target="_blank" rel="noopener">Read the README ↗</a></div>
   <div class="notes"><details><summary>How does a lab produce its summary?</summary><p>Each lab generates its own key and summarizes its own CSV. Keep the private key on the lab’s machine and send only the public key to the coordinator’s keyring.</p><div class="commands"><pre><code>go run ./cmd/concordia keygen --lab lab-alpha --private-out lab-alpha.key.json --public-out lab-alpha.pub.json
 go run ./cmd/concordia summarize --study study.json --csv lab-alpha.csv \
   --key lab-alpha.key.json --out lab-alpha.summary.json</code></pre><button class="small interactive" type="button" data-copy>Copy</button></div></details><details><summary>What do the exit codes mean?</summary><p>0 is success. 1 is a verification, validation or runtime error. 2 is a usage error.</p></details></div>

@@ -61,7 +61,7 @@ Reserve CPU, memory and accelerators for a bounded time, check the budget and re
 
 ## Get Fabrica
 
-Use Git and Go 1.26 or newer. Fabrica uses only the standard library and runs offline.
+Use Git and Go 1.27 or newer. Fabrica uses only the standard library and runs offline.
 
 ```sh
 git clone https://github.com/WillBeebe/fabrica.git
@@ -109,7 +109,7 @@ Fabrica models scheduling decisions in process. It never launches a process, mak
         <p class="cid-turn">Finish early so someone else can use the slot. The return matters as much as the allocation.</p>
         <div class="cid-device-row">
           <span class="cid-device-mark" data-cid-device="fabrica" aria-hidden="true"><noscript><img src="./device-dark.svg" width="68" height="40" alt=""></noscript></span>
-          <div class="cid-device-meta"><strong>Stock cube</strong> · Reservation ticket · Go 1.26 standard-library scheduler</div>
+          <div class="cid-device-meta"><strong>Stock cube</strong> · Reservation ticket · Go 1.27 standard-library scheduler</div>
         </div>
       </div>
       <div class="cid-stage-card">
@@ -346,11 +346,11 @@ Fabrica models scheduling decisions in process. It never launches a process, mak
   </div>
   <div class="folio between"><h2>Run it locally</h2><span class="eyebrow interactive folio-step">Step 01 of 03</span></div>
   <nav class="chapters interactive" aria-label="Getting started"><a href="#guide/start"><i>01</i>Get Fabrica</a><a href="#guide/demo"><i>02</i>Run the demo</a><a href="#guide/trace"><i>03</i>Replay a trace</a></nav>
-  <div class="chapters-body"><article data-chapter="start"><p>Use Git and Go 1.26 or newer. Fabrica uses only the standard library and runs offline.</p><div class="commands"><pre><code>git clone https://github.com/WillBeebe/fabrica.git
+  <div class="chapters-body"><article data-chapter="start"><p>Use Git and Go 1.27 or newer. Fabrica uses only the standard library and runs offline.</p><div class="commands"><pre><code>git clone https://github.com/WillBeebe/fabrica.git
 cd fabrica</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more interactive" href="#guide/demo">Run the demo →</a></article><article data-chapter="demo"><p>Run the offline demo. It prints one <code>agent-report/v1</code> object on standard output.</p><div class="commands"><pre><code>go run ./cmd/fabrica demo</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more interactive" href="#guide/trace">Replay a trace →</a></article><article data-chapter="trace"><p>Replay the example inventory and request trace, with competing jobs and expiry reuse. Add <code>--strict</code> to exit 1 on any denial or conflict.</p><div class="commands"><pre><code>go run ./cmd/fabrica simulate \
   --inventory ./examples/inventory.json \
   --trace ./examples/trace.json</code></pre><button class="small interactive" type="button" data-copy>Copy commands</button></div><a class="more" href="#inspector/reserve">Inspect the reservation →</a></article></div>
-  <div class="foot between"><span>Go 1.26+ · standard library only</span><a href="https://github.com/WillBeebe/fabrica" target="_blank" rel="noopener">Read the README ↗</a></div>
+  <div class="foot between"><span>Go 1.27+ · standard library only</span><a href="https://github.com/WillBeebe/fabrica" target="_blank" rel="noopener">Read the README ↗</a></div>
   <div class="notes"><details><summary>How do I reserve from Go?</summary><p>Create a scheduler from an inventory and call <code>Reserve</code>. A retry with the same request ID and the same parameters returns the original reservation with <code>replayed: true</code>.</p><div class="commands"><pre><code>sched, err := fabrica.NewScheduler(inv, fabrica.WithClock(clock))
 res, err := sched.Reserve(fabrica.ReserveRequest{
     RequestID: &quot;req-1&quot;, Owner: &quot;job-alpha&quot;,

@@ -9,7 +9,7 @@ Compare two independently signed builds of the same source and recipe, and tell 
 
 ## Get Speculum
 
-Use Git and Go 1.26 or newer.
+Use Git and Go 1.27 or newer.
 
 ```sh
 git clone https://github.com/WillBeebe/speculum.git
