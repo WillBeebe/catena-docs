@@ -27,6 +27,10 @@ Archived long-form documentation, historical phase plans/runs, and audit records
 - **`origin-comlink/docs`:** Excluded — `WillBeebe/origin-comlink` is a private repository and `catena-docs` is public.
 - **`eventum/docs`:** Deferred until the in-flight Eventumd swarm in `WillBeebe/eventum` completes.
 
+## Sites
+
+[`sites/`](sites/README.md) is a pilot for hosting Catena websites here, starting with Vestigium.
+
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)).
