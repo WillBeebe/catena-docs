@@ -29,7 +29,7 @@ Archived long-form documentation, historical phase plans/runs, and audit records
 
 ## Sites
 
-[`sites/`](sites/README.md) is a pilot for hosting Catena websites here, starting with Vestigium.
+[`sites/`](sites/README.md) holds the Catena websites served from this repository.
 
 ## License
 

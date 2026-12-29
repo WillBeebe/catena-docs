@@ -1,21 +1,23 @@
 # Sites
 
-Pilot for keeping Catena websites in this repository. The originals remain in
-their source repositories and are still the ones to edit until a site is cut over.
+Catena websites served from this repository. Edit each site here: its source
+repository no longer deploys it.
 
-| Site | Copied from | Serve from |
-| --- | --- | --- |
-| `vestigium/` | [`WillBeebe/vestigium`](https://github.com/WillBeebe/vestigium) at `a318fc1` | `sites/vestigium/site` |
+| Site | Live at | Copied from | Vercel Root Directory |
+| --- | --- | --- | --- |
+| `concordia/` | [concordia-bice.vercel.app](https://concordia-bice.vercel.app) | [`WillBeebe/concordia`](https://github.com/WillBeebe/concordia) at `cf87cc1` | `sites/concordia/site` |
+| `fabrica/` | [fabrica.fyi](https://fabrica.fyi) | [`WillBeebe/fabrica`](https://github.com/WillBeebe/fabrica) at `e7a6d9a` | `sites/fabrica/site` |
+| `speculum/` | [speculum.fyi](https://speculum.fyi) | [`WillBeebe/speculum`](https://github.com/WillBeebe/speculum) at `221f6f2` | `sites/speculum/site` |
+| `vestigium/` | [vestigium.fyi](https://vestigium.fyi) | [`WillBeebe/vestigium`](https://github.com/WillBeebe/vestigium) at `a318fc1` | `sites/vestigium/site` |
 
-Each site is its own Go module. From its folder:
+Each site is its own Go module. From its folder, using the folder's name:
 
 ```sh
-go run ./cmd/vestigium-site --check
+go run ./cmd/<name>-site --check
 go test ./...
 ```
 
-To deploy, set the Vercel project's Root Directory to the "Serve from" path.
-`vercel.json` there is unchanged from the original.
+Pushes to `main` deploy to production.
 
-The browser behaviour test in `site_policy_test.go` needs `gjs` and is skipped
-without it.
+Where a site has `site_policy_test.go`, its browser behaviour test needs `gjs`
+and is skipped without it.

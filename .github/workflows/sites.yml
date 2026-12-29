@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [vestigium]
+        site: [concordia, fabrica, speculum, vestigium]
     permissions:
       contents: read
     runs-on: ubuntu-latest
