@@ -1,0 +1,416 @@
+fari 4
+export stylesheet cogitamus_site_style
+  rule ".nums-band"
+    display = "grid"
+    grid_template_columns = "repeat(4, minmax(0, 1fr))"
+    gap = "28px 36px"
+    margin_top = "44px"
+    padding_top = "36px"
+    border_top = "2px solid #15131f"
+  end
+  rule ".nums-band dd"
+    font_size = "clamp(32px, 3.1vw, 54px)"
+    color = "#15131f"
+  end
+  rule ".nums-band dt"
+    max_width = "none"
+    color = "#2c2840"
+  end
+  rule ".primer-grid"
+    display = "grid"
+    grid_template_columns = "minmax(0, 1.15fr) minmax(0, 1fr)"
+    gap = "36px var(--gap)"
+    align_items = "start"
+    margin_top = "36px"
+  end
+  rule ".cid-stage"
+    background = "#ffffff"
+    border_radius = "14px"
+    overflow = "hidden"
+    cursor = "pointer"
+  end
+  rule ".cid-art"
+    display = "block"
+    width = "100%"
+    height = "auto"
+  end
+  rule ".cid-controls"
+    display = "flex"
+    flex_wrap = "wrap"
+    gap = "10px"
+    margin_top = "18px"
+  end
+  rule ".cid-btn"
+    display = "inline-flex"
+    align_items = "center"
+    justify_content = "center"
+    min_height = "44px"
+    padding = "0 18px"
+    border = "2px solid #15131f"
+    border_radius = "14px"
+    background = "#ffffff"
+    color = "#15131f"
+    font_weight = "600"
+    font_size = ".9rem"
+    line_height = "1.2"
+    text_decoration = "none"
+  end
+  rule ".cid-btn:hover"
+    text_decoration = "underline 2px"
+    text_underline_offset = "4px"
+  end
+  rule ".cid-btn-strong"
+    background = "#ff3d1c"
+    border_color = "#ff3d1c"
+    color = "#15131f"
+  end
+  rule ".cid-reply"
+    margin_top = "16px"
+    font_size = "1.05rem"
+    font_weight = "600"
+    line_height = "1.45"
+    color = "#15131f"
+  end
+  rule ".cid-disclosure"
+    margin_top = "8px"
+    font_size = ".86rem"
+    line_height = "1.5"
+    color = "#3a3550"
+  end
+  rule ".step-tag"
+    display = "block"
+    margin_bottom = "14px"
+    font_weight = "600"
+    font_size = "1.05rem"
+    color = "#15131f"
+  end
+  rule ".stack-s>*+*"
+    margin_top = "10px"
+  end
+  rule ".loop-grid"
+    display = "grid"
+    grid_template_columns = "minmax(0, 1fr) minmax(0, 1.15fr)"
+    gap = "36px var(--gap)"
+    align_items = "start"
+    margin_top = "36px"
+  end
+  rule ".loop-switches"
+    display = "grid"
+    gap = "12px"
+  end
+  rule ".loop-switch"
+    display = "flex"
+    align_items = "center"
+    justify_content = "space-between"
+    gap = "16px"
+    min_height = "54px"
+    padding = "12px 16px"
+    border_bottom = "1px solid var(--hair)"
+    cursor = "pointer"
+    font_weight = "500"
+  end
+  rule ".loop-switch input"
+    width = "22px"
+    height = "22px"
+    flex = "0 0 auto"
+    accent_color = "#1f3fe6"
+  end
+  rule ".loop-switch-lbl"
+    flex = "1 1 auto"
+  end
+  rule ".loop-switch-wt"
+    font_family = "var(--mono)"
+    font_size = ".88rem"
+    font_weight = "600"
+    color = "#1f3fe6"
+    white_space = "nowrap"
+  end
+  rule ".loop-meter-svg"
+    display = "block"
+    width = "100%"
+    height = "auto"
+    margin = "18px 0 14px"
+  end
+  rule ".loop-score-row"
+    display = "flex"
+    flex_wrap = "wrap"
+    align_items = "baseline"
+    gap = "10px 24px"
+  end
+  rule ".loop-verdict"
+    font_family = "var(--display)"
+    font_size = "clamp(26px, 2.4vw, 42px)"
+    line_height = "1.1"
+    color = "#15131f"
+  end
+  rule ".loop-verdict.is-yield"
+    color = "#1f3fe6"
+  end
+  rule ".loop-verdict.is-fallback"
+    color = "#c22403"
+  end
+  rule ".loop-math"
+    margin_top = "10px"
+    font_family = "var(--mono)"
+    font_size = ".86rem"
+    color = "#4a4660"
+  end
+  rule ".loop-note"
+    margin_top = "14px"
+    color = "#4a4660"
+    font_size = ".94rem"
+    line_height = "1.55"
+  end
+  rule ".wb-tabs"
+    display = "flex"
+    flex_wrap = "wrap"
+    gap = "10px"
+    margin_top = "30px"
+  end
+  rule ".wb-panel"
+    margin_top = "32px"
+  end
+  rule ".wb-grid"
+    display = "grid"
+    grid_template_columns = "minmax(0, 1fr) minmax(0, 1.15fr)"
+    gap = "36px var(--gap)"
+    align_items = "start"
+  end
+  rule ".cg-radial-box figure"
+    position = "relative"
+    max_width = "440px"
+    margin = "0 auto"
+    text_align = "center"
+  end
+  rule ".cg-radial-box svg"
+    display = "block"
+    width = "100%"
+    height = "auto"
+  end
+  rule ".cg-radial-box #ticks path"
+    stroke = "#c68a98"
+    stroke_width = "1.4"
+  end
+  rule ".cg-radial-box #dots path"
+    stroke = "#ff3d1c"
+  end
+  rule ".cg-radial-box #dots path.correct"
+    stroke = "#1f3fe6"
+  end
+  rule ".cg-radial-box figcaption"
+    margin_top = "14px"
+  end
+  rule ".cg-radial-pct"
+    display = "block"
+    font_family = "var(--display)"
+    font_size = "clamp(40px, 4vw, 64px)"
+    line_height = "1"
+    color = "#15131f"
+  end
+  rule ".cg-radial-frac"
+    display = "block"
+    margin_top = "6px"
+    font_family = "var(--mono)"
+    font_size = ".94rem"
+    font_weight = "600"
+    color = "#15131f"
+  end
+  rule ".cg-radial-legend"
+    display = "block"
+    margin_top = "6px"
+    font_size = ".88rem"
+    color = "#3a3550"
+  end
+  rule ".cg-case-actions"
+    display = "flex"
+    flex_wrap = "wrap"
+    gap = "10px"
+    margin_bottom = "22px"
+  end
+  rule ".wb-subhead"
+    margin_bottom = "10px"
+    font_size = "clamp(24px, 2.2vw, 38px)"
+  end
+  rule ".wb-note"
+    font_size = "1rem"
+    line_height = "1.58"
+    color = "#15131f"
+  end
+  rule ".cg-status-box"
+    margin_top = "18px"
+    padding_top = "16px"
+    border_top = "2px solid #15131f"
+    font_size = "1rem"
+    line_height = "1.55"
+    color = "#15131f"
+  end
+  rule ".cg-status-box.is-warn"
+    border_top_color = "#ff3d1c"
+  end
+  rule ".wb-mode-row"
+    display = "flex"
+    flex_wrap = "wrap"
+    gap = "10px"
+    margin_top = "22px"
+  end
+  rule ".wb-slider-row"
+    display = "grid"
+    gap = "8px"
+    margin_top = "24px"
+  end
+  rule ".wb-slider-head"
+    display = "flex"
+    justify_content = "space-between"
+    gap = "16px"
+    font_weight = "600"
+  end
+  rule ".cg-temp-slider"
+    display = "block"
+    width = "100%"
+    height = "44px"
+    accent_color = "#1f3fe6"
+  end
+  rule ".cg-temp-val"
+    font_family = "var(--mono)"
+    font_weight = "600"
+    color = "#1f3fe6"
+  end
+  rule ".wb-lab"
+    margin_bottom = "12px"
+    font_weight = "600"
+    color = "#15131f"
+  end
+  rule ".cg-blend-svg"
+    display = "block"
+    width = "100%"
+    height = "auto"
+  end
+  rule ".cg-prob-list"
+    display = "grid"
+    gap = "12px"
+    margin_bottom = "18px"
+  end
+  rule ".cg-prob-row"
+    display = "grid"
+    grid_template_columns = "92px minmax(0, 1fr) 64px"
+    gap = "14px"
+    align_items = "center"
+    font_weight = "600"
+  end
+  rule ".cg-prob-track"
+    height = "24px"
+    border_radius = "6px"
+    background = "#ffffff"
+    overflow = "hidden"
+  end
+  rule ".cg-prob-fill"
+    height = "100%"
+    background = "#15131f"
+    border_radius = "6px"
+    transition = "width .15s ease"
+  end
+  rule ".cg-prob-fill.is-top"
+    background = "#1f3fe6"
+  end
+  rule ".cg-prob-pct"
+    text_align = "right"
+    font_family = "var(--mono)"
+    font_variant_numeric = "tabular-nums"
+  end
+  rule ".cg-blend-evidence"
+    margin_top = "16px"
+    font_size = ".92rem"
+    line_height = "1.55"
+    color = "#3a3550"
+  end
+  rule ".cg-lab-filters"
+    display = "flex"
+    flex_wrap = "wrap"
+    gap = "10px"
+    margin_top = "28px"
+  end
+  rule ".cg-lab-grid"
+    display = "grid"
+    grid_template_columns = "repeat(3, minmax(0, 1fr))"
+    gap = "28px 44px"
+    margin_top = "34px"
+  end
+  rule ".cg-lab-card"
+    padding_top = "18px"
+    border_top = "2px solid #15131f"
+  end
+  rule ".cg-lab-name"
+    font_family = "var(--display)"
+    font_size = "1.45rem"
+    line_height = "1.2"
+    color = "#15131f"
+  end
+  rule ".cg-lab-name a"
+    text_underline_offset = "5px"
+  end
+  rule ".cg-lab-desc"
+    margin_top = "10px"
+    font_size = ".94rem"
+    line_height = "1.5"
+    color = "#15131f"
+  end
+  rule ".cg-lab-metric"
+    margin_top = "10px"
+    font_size = ".94rem"
+    line_height = "1.5"
+    color = "#2c2840"
+  end
+  rule ".cg-notes-panel"
+    margin_top = "30px"
+    border_top = "2px solid #15131f"
+  end
+  rule ".cg-notes-panel details"
+    padding = "12px 0"
+    border_bottom = "1px solid var(--hair)"
+  end
+  rule ".cg-notes-panel summary"
+    font_family = "var(--display)"
+    font_size = "clamp(22px, 2vw, 32px)"
+    font_weight = "400"
+    line_height = "1.25"
+    color = "#15131f"
+  end
+  rule ".cg-notes-panel details p"
+    margin_top = "12px"
+    max_width = "68ch"
+    color = "#4a4660"
+  end
+  rule ".brief-box"
+    margin_top = "28px"
+    border_top = "1px solid #353147"
+    padding_top = "14px"
+  end
+  rule ".brief-box summary"
+    color = "#ffc60a"
+  end
+  rule ".brief-box .code"
+    margin_top = "14px"
+  end
+  media "(max-width: 1080px)"
+    rule ".cg-lab-grid"
+      grid_template_columns = "repeat(2, minmax(0, 1fr))"
+    end
+  end
+  media "(max-width: 900px)"
+    rule ".nums-band"
+      grid_template_columns = "repeat(2, minmax(0, 1fr))"
+    end
+    rule ".primer-grid, .loop-grid, .wb-grid"
+      grid_template_columns = "minmax(0, 1fr)"
+    end
+  end
+  media "(max-width: 760px)"
+    rule ".cg-lab-grid"
+      grid_template_columns = "minmax(0, 1fr)"
+    end
+    rule ".cg-prob-row"
+      grid_template_columns = "78px minmax(0, 1fr) 56px"
+      gap = "10px"
+    end
+  end
+end

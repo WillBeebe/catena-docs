@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cogitamus: Four messages. Same weights.</title>
+<meta name="description" content="Four short messages took a tiny model from one right answer in three to all of them, and nothing inside it changed. Then a plain rule tied. Cogitamus studies what one model can teach another.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://cogitamus.fyi/">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="icon" type="image/png" href="./favicon.png" sizes="192x192">
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="./favicon.png">
+<link rel="alternate" type="text/markdown" href="./agents.md" title="Agent brief">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cogitamus.fyi/">
+<meta property="og:title" content="Cogitamus: Four messages. Same weights.">
+<meta property="og:description" content="Four short messages took a tiny model from one right answer in three to all of them, and nothing inside it changed. Then a plain rule tied. Cogitamus studies what one model can teach another.">
+<meta property="og:image" content="https://cogitamus.fyi/preview.png">
+<meta property="og:image:alt" content="Cogitamus. Four messages. Same weights.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="./fonts.css">
+<link rel="stylesheet" href="./tokens.css">
+<link rel="stylesheet" href="./shell.css">
+<link rel="stylesheet" href="./identity.css">
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./fonts/caprasimo.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body data-root="." data-project="cogitamus" data-page="index">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Catena ecosystem">
+  <a class="me" href="./index.html" aria-current="page">Cogitamus</a>
+  <span class="kin"><a href="https://catena.fyi/">Catena</a><a href="https://nectere.fyi/">Nectere</a><a href="https://fari.fyi/">Fari</a><a href="https://comlink.fyi/">Comlink</a><a href="https://nexum.fyi/">Nexum</a><a href="https://fari.fyi/memoria/">Memoria</a><a href="https://eventum.fyi/">Eventum</a></span>
+  <span class="loc"><a href="./index.html" class="on">Overview</a><a href="./engineering.html">Engineering</a><a href="https://github.com/WillBeebe/cogitamus#readme">README</a></span>
+</nav>
+<main id="main" tabindex="-1">
+
+<header class="hero">
+  <div class="tx"><h1>Four messages.<br>Same weights.</h1></div>
+  <div class="hero-wide"><svg class="art" viewBox="0 0 1440 860" fill="currentColor" role="img" aria-label="Two cut-paper heads, one red and one blue, facing four numbered lessons"><g transform="translate(210 590) scale(2.05 2.05)"><path d="M-70 150V70C-128 40 -132 -92 -34 -122C54 -148 96 -92 96 -46L132 12L98 22V62C98 84 78 90 48 84V150Z" fill="#ff3d1c"/><circle cx="46" cy="-34" r="25" fill="#ffffff"/><circle cx="54" cy="-34" r="12" fill="#15131f"/><path d="M62 46H98" fill="none" stroke="#15131f" stroke-width="7" stroke-linecap="round"/><path d="M-80 -36a30 30 0 1 1 36 30" fill="none" stroke="#ffc60a" stroke-width="13" stroke-linecap="round"/></g><g transform="translate(1230 590) scale(-2.05 2.05)"><path d="M-70 150V70C-128 40 -132 -92 -34 -122C54 -148 96 -92 96 -46L132 12L98 22V62C98 84 78 90 48 84V150Z" fill="#1f3fe6"/><circle cx="46" cy="-34" r="25" fill="#ffffff"/><circle cx="54" cy="-34" r="12" fill="#15131f"/><path d="M62 46H98" fill="none" stroke="#15131f" stroke-width="7" stroke-linecap="round"/><path d="M-80 -36a30 30 0 1 1 36 30" fill="none" stroke="#ffc60a" stroke-width="13" stroke-linecap="round"/></g><g transform="rotate(-6 570 610)"><rect x="532" y="565" width="76" height="90" fill="#ffc60a"/><text x="570" y="628" font-size="46" class="d" fill="#15131f" text-anchor="middle">1</text></g><g transform="rotate(4 670 610)"><rect x="632" y="565" width="76" height="90" fill="#ffd3dc"/><text x="670" y="628" font-size="46" class="d" fill="#15131f" text-anchor="middle">2</text></g><g transform="rotate(-3 770 610)"><rect x="732" y="565" width="76" height="90" fill="#ffc60a"/><text x="770" y="628" font-size="46" class="d" fill="#15131f" text-anchor="middle">3</text></g><g transform="rotate(6 870 610)"><rect x="832" y="565" width="76" height="90" fill="#ffd3dc"/><text x="870" y="628" font-size="46" class="d" fill="#15131f" text-anchor="middle">4</text></g></svg></div>
+  <div class="hero-small"><svg class="art" viewBox="0 0 420 290" fill="currentColor" role="img" aria-label="Two cut-paper heads facing four numbered lessons"><g transform="translate(50 174) scale(0.76 0.76)"><path d="M-70 150V70C-128 40 -132 -92 -34 -122C54 -148 96 -92 96 -46L132 12L98 22V62C98 84 78 90 48 84V150Z" fill="#ff3d1c"/><circle cx="46" cy="-34" r="25" fill="#ffffff"/><circle cx="54" cy="-34" r="12" fill="#15131f"/><path d="M62 46H98" fill="none" stroke="#15131f" stroke-width="7" stroke-linecap="round"/><path d="M-80 -36a30 30 0 1 1 36 30" fill="none" stroke="#ffc60a" stroke-width="13" stroke-linecap="round"/></g><g transform="translate(370 174) scale(-0.76 0.76)"><path d="M-70 150V70C-128 40 -132 -92 -34 -122C54 -148 96 -92 96 -46L132 12L98 22V62C98 84 78 90 48 84V150Z" fill="#1f3fe6"/><circle cx="46" cy="-34" r="25" fill="#ffffff"/><circle cx="54" cy="-34" r="12" fill="#15131f"/><path d="M62 46H98" fill="none" stroke="#15131f" stroke-width="7" stroke-linecap="round"/><path d="M-80 -36a30 30 0 1 1 36 30" fill="none" stroke="#ffc60a" stroke-width="13" stroke-linecap="round"/></g><g transform="rotate(-6 162 166)"><rect x="149" y="149" width="26" height="34" fill="#ffc60a"/><text x="162" y="173" font-size="19" class="d" fill="#15131f" text-anchor="middle">1</text></g><g transform="rotate(4 194 188)"><rect x="181" y="171" width="26" height="34" fill="#ffd3dc"/><text x="194" y="195" font-size="19" class="d" fill="#15131f" text-anchor="middle">2</text></g><g transform="rotate(-3 226 166)"><rect x="213" y="149" width="26" height="34" fill="#ffc60a"/><text x="226" y="173" font-size="19" class="d" fill="#15131f" text-anchor="middle">3</text></g><g transform="rotate(6 258 188)"><rect x="245" y="171" width="26" height="34" fill="#ffd3dc"/><text x="258" y="195" font-size="19" class="d" fill="#15131f" text-anchor="middle">4</text></g></svg></div>
+</header>
+
+<section class="sec band" id="overview">
+  <div class="split">
+    <h2 class="band-h2">One in three became every one. Then a fixed rule tied.</h2>
+    <div>
+      <p class="lede">Give a tiny model a task it barely knows and leave its weights alone. Weights are the numbers a model learns with. Let another model send it four signed lessons. Ask again. So what did the lesson carry?</p>
+      <div class="acts">
+        <a class="cta solid" href="#workbench">Replay 1,152 decisions</a>
+        <a class="cta alt" href="./engineering.html">See every answer</a>
+      </div>
+    </div>
+  </div>
+  <dl class="nums nums-band" aria-label="The result in four numbers">
+    <div><dt>right answers out of 1,152 before the lessons. That’s what guessing gets you.</dt><dd>384</dd></div>
+    <div><dt>right answers after four lessons. Every single one.</dt><dd>1,152</dd></div>
+    <div><dt>numbers inside the model. None of them changed.</dt><dd>2,459</dd></div>
+    <div><dt>right answers for a plain rule somebody wrote by hand. So we keep looking.</dt><dd>1,152</dd></div>
+  </dl>
+</section>
+
+<section class="sec raise" id="how">
+  <div class="split lean">
+    <h2>Pass a lesson. Leave the weights alone.</h2>
+    <p class="lede mut">Two teachers each know half of a rule. They write down two examples each and send them. The listener reads all four. That’s the whole lesson.</p>
+  </div>
+  <div class="primer-grid">
+    <div>
+      <span id="cg-press-step" class="step-tag">2 of 4 lessons passed</span>
+      <div id="cid-cogitamus-mount" data-cid-mount="cogitamus"></div>
+      <noscript><p>Turn on JavaScript to pass the lessons yourself.</p></noscript>
+    </div>
+    <div class="stack">
+      <div class="stack-s">
+        <h3>The lesson is only a message</h3>
+        <p class="mut">Take the four messages away and the listener goes straight back to 384. Give it lessons from a different puzzle and it gets 397. What it knew was in the messages.</p>
+      </div>
+      <div class="stack-s">
+        <h3>One good question helps too</h3>
+        <p class="mut">Cogito is the half of this project with only one model. Before it picks a repair, it asks one question. With the answer it’s right 2,048 times out of 2,048. With no answer, half the time.</p>
+      </div>
+      <div class="stack-s">
+        <h3>We print the tie</h3>
+        <p class="mut">A plain rule did both jobs just as well. That means we can’t say the model discovered anything special. We can say the lesson got through.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="loop">
+  <div class="split lean">
+    <h2>Between turns, should you let somebody else go first?</h2>
+    <p class="lede mut"><a href="https://nectere.fyi/#loop">Nectere</a> runs teams of AI agents. After every turn, its thinking loop works out what should happen next. Cogitamus gives it a quick second opinion about one thing: when to step aside for another team.</p>
+  </div>
+  <div class="loop-grid">
+    <div>
+      <p class="eyebrow">What’s going on right now</p>
+      <div class="loop-switches" id="loop-switches">
+        <label class="loop-switch" for="sig-blocked">
+          <input type="checkbox" id="sig-blocked" checked>
+          <span class="loop-switch-lbl">Another team is stuck, waiting for room</span>
+          <span class="loop-switch-wt">+1.6</span>
+        </label>
+        <label class="loop-switch" for="sig-safe">
+          <input type="checkbox" id="sig-safe" checked>
+          <span class="loop-switch-lbl">This is a safe place to pause</span>
+          <span class="loop-switch-wt">+1.2</span>
+        </label>
+        <label class="loop-switch" for="sig-idle">
+          <input type="checkbox" id="sig-idle" checked>
+          <span class="loop-switch-lbl">Nothing else here is ready to start</span>
+          <span class="loop-switch-wt" id="sig-idle-wt">+0.8</span>
+        </label>
+        <label class="loop-switch" for="sig-wait">
+          <input type="checkbox" id="sig-wait" checked>
+          <span class="loop-switch-lbl">Somebody has waited 30 seconds or more</span>
+          <span class="loop-switch-wt">+0.5</span>
+        </label>
+      </div>
+      <p class="small mut gap-s">The number shows how hard each one pushes. It all starts from &minus;1.8, so with nothing switched on the answer is no. If there’s still work ready here, the third one pushes the other way.</p>
+    </div>
+    <div>
+      <p class="eyebrow">How sure it is</p>
+      <div class="loop-score-row" aria-live="polite">
+        <span class="big" id="loop-pct">90.9%</span>
+        <span class="loop-verdict is-yield" id="loop-verdict">Let them go first.</span>
+      </div>
+      <svg class="loop-meter-svg" viewBox="0 0 560 104" role="img" aria-label="How sure it is, with a line at 55 percent">
+        <rect x="0" y="28" width="560" height="36" fill="#ffd3dc"/>
+        <rect id="loop-bar" x="0" y="28" width="509" height="36" fill="#1f3fe6"/>
+        <path d="M308 14L308 78" stroke="#15131f" stroke-width="3" stroke-dasharray="5 4"/>
+        <text x="308" y="100" text-anchor="middle" font-size="19" font-weight="600" fill="#15131f">55%, where it speaks up</text>
+        <text x="0" y="20" font-size="19" font-weight="600" fill="#4a4660">0%</text>
+        <text x="560" y="20" text-anchor="end" font-size="19" font-weight="600" fill="#4a4660">100%</text>
+      </svg>
+      <p class="loop-math" id="loop-math" aria-live="polite">−1.8 + 1.6 + 1.2 + 0.8 + 0.5 = +2.3</p>
+      <p class="loop-note" id="loop-explain" aria-live="polite">It’s over the line, so it makes the suggestion. Nectere’s own rules still decide.</p>
+      <p class="small mut gap-s">These are the real weights. It only ever sees twenty-seven plain facts, never anybody’s words, and it has two thousandths of a second. If it’s late or something looks wrong, Nectere carries on without it. <a href="./engineering.html#loop">See all twenty-seven</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec deep" id="whats-new">
+  <div class="split lean">
+    <h2>New with Catena 1, Nectere 2 and Fari 5.</h2>
+    <p class="lede mut">Cogitamus started as a set of experiments. Some of it now has a day job.</p>
+  </div>
+  <div class="trio gap">
+    <div class="stack-s">
+      <h3>Nectere 2</h3>
+      <p class="mut">The thinking loop is on from the start, and it never calls an outside model. Cogitamus sits inside it, along with seventeen small models that come built in. <a href="https://nectere.fyi/#nectere-2">What’s new in Nectere 2</a></p>
+    </div>
+    <div class="stack-s">
+      <h3>Fari 5</h3>
+      <p class="mut">Fari is the language the lessons travel in. Version 5 lets an answer change while sound, pictures and words are still arriving, and says when it’s final. <a href="https://fari.fyi/#fari-5">What’s new in Fari 5</a></p>
+    </div>
+    <div class="stack-s">
+      <h3>Catena 1</h3>
+      <p class="mut">Catena puts the whole family together. Release 1.0.1 names one exact version of each piece, this one included, so everybody gets the same set. <a href="https://nectere.fyi/#install">Install it with Nectere</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pillars">
+  <div class="split lean">
+    <h2>Six things we’re trying to find out.</h2>
+    <p class="lede mut">Each one comes with a test that could prove it wrong. The numbers and the drawings are on the <a href="./engineering.html">engineering page</a>.</p>
+  </div>
+  <div class="trio trio-3 gap">
+    <div class="stack-s">
+      <h3>Can a message teach?</h3>
+      <p class="mut">Two teachers, half a rule each, two examples each. The listener joins the halves without changing. <a href="./engineering.html#lessons">See the four lessons</a></p>
+    </div>
+    <div class="stack-s">
+      <h3>Which question is worth asking?</h3>
+      <p class="mut">Cogito put back four missing rows of Fari’s grammar in 11 questions. It also found a number that Go and Erlang wrote differently. <a href="./engineering.html#cogito">See what it asked</a></p>
+    </div>
+    <div class="stack-s">
+      <h3>Can you lend a memory?</h3>
+      <p class="mut">One model counts what worked. Another borrows the counts, and goes from 405 right to 859. If the message was changed on the way, it’s ignored. <a href="./engineering.html#dwg-03">Follow the envelope</a></p>
+    </div>
+    <div class="stack-s">
+      <h3>When is a claim backed up?</h3>
+      <p class="mut">Two people telling the same story might be one person’s story. So the rules ask for two separate sources before a claim counts. <a href="./engineering.html#c21">Read the rule</a></p>
+    </div>
+    <div class="stack-s">
+      <h3>How small can useful be?</h3>
+      <p class="mut">All seventeen models inside Nectere come to 365 kilobytes. They run on your own machine, with no graphics card and no network. <a href="./engineering.html#dwg-04">See each one’s size</a></p>
+    </div>
+    <div class="stack-s">
+      <h3>What would prove us wrong?</h3>
+      <p class="mut">We keep the runs with no lesson, the wrong lesson and the plain rule. You can check the saved results yourself, offline. <a href="./engineering.html#limits">Read the limits</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec raise" id="workbench">
+  <div class="split lean">
+    <h2>Go through the answers yourself.</h2>
+    <p class="lede mut">Every dot is one real decision from a saved run. Blue is right, red is wrong. The second tab lets you lend the model a memory, then tamper with it.</p>
+  </div>
+  <span id="collective"></span><span id="cogito"></span>
+
+  <div class="wb-tabs" role="tablist" aria-label="Two things to try">
+    <button type="button" class="btn-chip is-active" role="tab" aria-selected="true" data-wb-tab="radial">Replay the answers</button>
+    <button type="button" class="btn-chip" role="tab" aria-selected="false" data-wb-tab="blend">Lend it a memory</button>
+  </div>
+
+  <div class="wb-panel" data-wb-panel="radial">
+    <div class="wb-grid">
+      <div class="cg-radial-box">
+        <figure>
+          <svg viewBox="-220 -220 440 440" role="img" aria-label="Every decision as a dot, right or wrong">
+            <g id="ticks" fill="none"></g>
+            <g id="dots" stroke-linecap="round" fill="none"></g>
+          </svg>
+          <figcaption aria-live="polite" aria-atomic="true">
+            <strong class="cg-radial-pct">100%</strong>
+            <span class="cg-radial-frac">1,152 / 1,152</span>
+            <small class="cg-radial-legend">Blue is right. Red is wrong.</small>
+          </figcaption>
+        </figure>
+      </div>
+      <div>
+        <p class="wb-lab" id="wb-lab-a">Four lessons</p>
+        <div class="cg-case-actions" role="group" aria-labelledby="wb-lab-a">
+          <button type="button" class="btn-chip" data-cg-case="before" aria-pressed="false">Before</button>
+          <button type="button" class="btn-chip is-active" data-cg-case="taught" aria-pressed="true">After four lessons</button>
+          <button type="button" class="btn-chip" data-cg-case="reset" aria-pressed="false">Lessons cleared</button>
+        </div>
+        <p class="wb-lab" id="wb-lab-b">Cogito’s one question</p>
+        <div class="cg-case-actions" role="group" aria-labelledby="wb-lab-b">
+          <button type="button" class="btn-chip" data-cg-case="cogito" aria-pressed="false">It gets an answer</button>
+          <button type="button" class="btn-chip" data-cg-case="silent" aria-pressed="false">Nobody answers</button>
+          <button type="button" class="btn-chip" data-cg-case="swapped" aria-pressed="false">Answers swapped</button>
+        </div>
+        <h3 id="cg-case-title" class="wb-subhead">After four lessons</h3>
+        <p id="cg-case-note" class="wb-note"></p>
+        <p class="cg-status-box" id="cg-case-ctrl"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wb-panel" data-wb-panel="blend" hidden>
+    <div class="wb-grid">
+      <div>
+        <h3 class="wb-subhead">A close call, and a memory of sixteen others</h3>
+        <p class="wb-note">The model has three choices and leans a little towards A. Another model kept count of what worked in cases like this one: A once, B twice, C thirteen times. It sends the counts over in one signed message.</p>
+        <div class="wb-mode-row" role="group" aria-label="What happens to the memory">
+          <button type="button" class="btn-chip is-active" data-blend-mode="verified" aria-pressed="true">It arrives safely</button>
+          <button type="button" class="btn-chip" data-blend-mode="unseen" aria-pressed="false">It’s about something else</button>
+          <button type="button" class="btn-chip" data-blend-mode="tampered" aria-pressed="false">Somebody changed it</button>
+        </div>
+        <div class="wb-slider-row">
+          <div class="wb-slider-head">
+            <label for="cg-temp-slider">How loosely it holds its own hunch</label>
+            <output id="cg-temp-val" class="cg-temp-val" for="cg-temp-slider">8.0</output>
+          </div>
+          <input id="cg-temp-slider" class="cg-temp-slider" type="range" min="1" max="12" step="0.5" value="8">
+          <p class="small mut">Left holds tight, right lets go. The study used 8.</p>
+        </div>
+      </div>
+      <div>
+        <p class="wb-lab">What it picks</p>
+        <div class="cg-prob-list">
+          <div class="cg-prob-row"><span>Choice A</span><div class="cg-prob-track"><div id="cg-bar-A" class="cg-prob-fill"></div></div><strong id="cg-pct-A" class="cg-prob-pct">12.0%</strong></div>
+          <div class="cg-prob-row"><span>Choice B</span><div class="cg-prob-track"><div id="cg-bar-B" class="cg-prob-fill"></div></div><strong id="cg-pct-B" class="cg-prob-pct">16.0%</strong></div>
+          <div class="cg-prob-row"><span>Choice C</span><div class="cg-prob-track"><div id="cg-bar-C" class="cg-prob-fill is-top"></div></div><strong id="cg-pct-C" class="cg-prob-pct">72.0%</strong></div>
+        </div>
+        <p id="cg-blend-status" class="cg-status-box" aria-live="polite"></p>
+        <p class="cg-blend-evidence">This is one worked example, using the real sum. In the study the memory took the model from 405 right to 859, out of 1,152. When the message had been changed, it was ignored all 1,152 times.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fleet">
+  <div class="split lean">
+    <h2>Seventeen small models, already at work.</h2>
+    <p class="lede mut">They come inside Nectere and run on your own machine. Together they take up 365 kilobytes. <a href="./engineering.html#dwg-04">See every one of them</a>.</p>
+  </div>
+  <dl class="nums nums-band" aria-label="What the seventeen models do">
+    <div><dt>plan the work. They split a goal into steps and judge which step should come next.</dt><dd>3</dd></div>
+    <div><dt>watch the cost. They judge how hard a job looks, which size of model it needs, and when a second look is worth it.</dt><dd>7</dd></div>
+    <div><dt>keep things tidy. They judge what an agent should keep in mind and what it can put away.</dt><dd>6</dd></div>
+    <div><dt>reads plain English. If it can’t tell what you meant, it says so.</dt><dd>1</dd></div>
+  </dl>
+</section>
+
+<section class="sec band" id="labs">
+  <div class="split lean">
+    <h2>Twelve experiments worth a look.</h2>
+    <p class="lede">There are 37 in all. Each keeps its failures next to its wins, and the code to run it again. <a href="./blue-jeans.html">Listen to the Blue Jeans restoration</a></p>
+  </div>
+  <div class="cg-lab-filters" role="group" aria-label="Choose a topic">
+    <button type="button" class="btn-chip is-active" data-lab-filter="all" aria-pressed="true">All twelve</button>
+    <button type="button" class="btn-chip" data-lab-filter="teaching" aria-pressed="false">Teaching and asking</button>
+    <button type="button" class="btn-chip" data-lab-filter="compiler" aria-pressed="false">Finding bugs</button>
+    <button type="button" class="btn-chip" data-lab-filter="epistemic" aria-pressed="false">Who to believe</button>
+    <button type="button" class="btn-chip" data-lab-filter="meta" aria-pressed="false">Passing it on</button>
+  </div>
+  <div class="cg-lab-grid">
+    <article class="cg-lab-card" data-lab-cat="teaching">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/lessons/README.md">Half a rule each</a></h3>
+      <p class="cg-lab-desc">Two teachers each see half of a rule. A small model that never changes puts the halves together.</p>
+      <p class="cg-lab-metric"><strong>384 right, then 1,152. Lessons cleared: 384 again.</strong> The plain rule tied.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="teaching">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/patch/README.md">Ask before you fix it</a></h3>
+      <p class="cg-lab-desc">Three possible repairs, one question allowed. Which question tells you the most?</p>
+      <p class="cg-lab-metric"><strong>2,048 of 2,048 with an answer. Half without one.</strong> The plain rule tied.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="compiler">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/compiler/README.md">Four missing rows</a></h3>
+      <p class="cg-lab-desc">We hid four rows of Fari’s own grammar table and let Cogito work out what they said.</p>
+      <p class="cg-lab-metric"><strong>All four back, in 11 questions.</strong> The plain rule tied.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="compiler">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/async/README.md">Two machines, one number</a></h3>
+      <p class="cg-lab-desc">The same program ran in Go and in Erlang. Cogito went looking for a case where they disagreed.</p>
+      <p class="cg-lab-metric"><strong>Found on try 7 of 36. Both agree now.</strong> Found a real bug.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="compiler">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/synthesis/README.md">Learning to write tests</a></h3>
+      <p class="cg-lab-desc">It read 66 public examples and learned which words belong together, so a tester can write new programs that look real.</p>
+      <p class="cg-lab-metric"><strong>375 words and 1,456 pairs.</strong> Used by Fari.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="teaching meta">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/docs/memoria-handoff.md">Lending a memory</a></h3>
+      <p class="cg-lab-desc">One model counts what worked and lends the counts to another in a single signed message.</p>
+      <p class="cg-lab-metric"><strong>405 right on its own, 859 with the memory, of 1,152.</strong> Advice only.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="epistemic">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/talk/TRUST.md">Who should you believe?</a></h3>
+      <p class="cg-lab-desc">Elm says Ian. So does Alder. But Elm was only quoting Alder, so that counts once.</p>
+      <p class="cg-lab-metric"><strong>89.36% by picking the best source for the topic. 83.34% by taking the first.</strong> Simulated.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="epistemic">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/talk/UNCERTAINTY.md">A teacher who admits mistakes</a></h3>
+      <p class="cg-lab-desc">The teacher adds one more thing to the lesson: how many times it was wrong. The pupil then knows when to check.</p>
+      <p class="cg-lab-metric"><strong>85.58% without that number, 91.78% with it.</strong> Simulated.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="epistemic">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/talk/STRUCTURE.md">Teaching a rule, not the answers</a></h3>
+      <p class="cg-lab-desc">A balance that sometimes lies. One model worked out when, and taught the rule to another.</p>
+      <p class="cg-lab-metric"><strong>1,526 keys found, then 3,997, of 4,096.</strong> Simulated.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="epistemic">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/talk/COLLECTIVE.md">Where are my keys?</a></h3>
+      <p class="cg-lab-desc">One mind knows about the bag. The other knows about the car. They swap one fact and both know where the keys are.</p>
+      <p class="cg-lab-metric"><strong>None of 20 before the exchange. All 20 after it.</strong> Two machines.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="meta">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/curriculum/README.md">Eight generations</a></h3>
+      <p class="cg-lab-desc">Each one plans twelve small experiments, then leaves a signed note for the next.</p>
+      <p class="cg-lab-metric"><strong>It helps when the next world is similar. It hurts when it isn’t.</strong> Can backfire.</p>
+    </article>
+    <article class="cg-lab-card" data-lab-cat="meta">
+      <h3 class="cg-lab-name"><a href="https://github.com/WillBeebe/cogitamus/blob/main/lab/metalearn/README.md">Learning how to learn</a></h3>
+      <p class="cg-lab-desc">A new mind gets two tries with something it has never seen. Can the last one leave it a better way to use them?</p>
+      <p class="cg-lab-metric"><strong>Yes, as long as some pattern carries over.</strong> Simulated.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="notes">
+  <div class="split lean">
+    <h2>Three questions people ask.</h2>
+    <p class="lede mut">The raw results are here too, exactly as the runs saved them.</p>
+  </div>
+  <div class="cg-notes-panel">
+    <details id="teaching">
+      <summary>How did the lessons work?</summary>
+      <p>Picture a map with a line across it. On one side you go one way, on the other side you go another. Each teacher found one line and sent an example from either side of it. All four examples arrived before anybody wrote the test.</p>
+      <p>In the first run, one teacher’s line was at 2 and the other’s was at 7. Neither had ever seen the point (3, 7). The listener used both lines and chose the right route.</p>
+      <p>Each run asked 16 questions in each of 72 made-up worlds, which comes to 1,152. We did it three times. Lessons from the wrong world only got 397 right.</p>
+      <p><a href="https://github.com/WillBeebe/cogitamus/tree/main/lab/lessons">Read the method</a> · <a href="./results/lessons.json">Get the results file</a></p>
+    </details>
+    <details id="patch">
+      <summary>What does Cogito ask?</summary>
+      <p>Two projects both say “try three times”, and both have tried three times. Does the first try count? If it does, stop. If only the retries count, there’s one left.</p>
+      <p>Nobody can know which without asking. Cogito picks that question, reads the answer, then picks one of three repairs. When we swapped the answers between the two projects, every single repair was wrong. So it really was listening.</p>
+      <p><a href="#cogito">See it in the replay</a> · <a href="https://github.com/WillBeebe/cogitamus/tree/main/lab/patch">Read the study</a> · <a href="./results/patch.json">Get the results file</a></p>
+    </details>
+    <details id="replicate">
+      <summary>What does this prove?</summary>
+      <p>That four signed examples can carry a rule from one model to another, when both already know what kind of rule to expect. That’s all. A plain rule did just as well, and everything here is a made-up task.</p>
+      <p>We don’t know yet whether a model can work out what to ask when nobody has told it what kind of answer to look for. <a href="https://github.com/WillBeebe/cogitamus/tree/main/lab">The lab guide</a> has everything you need to try.</p>
+    </details>
+  </div>
+</section>
+
+<section class="sec deep" id="start">
+  <div class="split lean">
+    <h2>Check it yourself.</h2>
+    <p class="lede mut">You need Go 1.27 or later. The first check makes sure nobody has changed the saved results. It needs no network.</p>
+  </div>
+  <div class="cmd"><pre class="code" id="verify-cmd" tabindex="0"><code>git clone https://github.com/WillBeebe/cogitamus.git
+cd cogitamus
+go run -mod=readonly ./lab/check
+go test -race -mod=readonly ./base/... ./handoff/... ./teaching/... ./review/... ./lab/...</code></pre><button type="button" class="copy" data-copy="verify-cmd">Copy</button></div>
+  <div class="brief-box" id="agent-brief">
+    <details>
+      <summary>Setting this up with an AI agent? Give it this page.</summary>
+      <pre class="code" tabindex="0"><code># Cogitamus
+
+[Cogitamus](https://cogitamus.fyi/) studies how one model changes what another can do without updating weights. [Cogito](https://cogitamus.fyi/#cogito) studies how a single model chooses a useful question. The site replays recorded synthetic experiments locally in your browser. See the [engineering page](https://cogitamus.fyi/engineering.html) for full drawings and source citations.
+
+## Check the evidence
+
+Use a fresh checkout and Go 1.27 or later. The quick check uses only the standard library.
+
+```sh
+git clone https://github.com/WillBeebe/cogitamus.git
+cd cogitamus
+go run -mod=readonly ./lab/check
+```
+
+Compare [before teaching](https://cogitamus.fyi/#collective/before), [four lessons](https://cogitamus.fyi/#collective), and [reset](https://cogitamus.fyi/#collective/reset). Each of three seeds returned 384, 1,152, and 384 correct routing decisions out of the same 1,152. The listener's 2,459 parameters stayed fixed. [Routing report](https://cogitamus.fyi/results/lessons.json)
+
+In the [patch experiment](https://cogitamus.fyi/results/patch.json), look for the shared scorer at seeds 109, 263, and 587. Each scored 1,024 of 2,048 without a reply, all 2,048 with the right reply, and zero with [swapped replies](https://cogitamus.fyi/#cogito/swapped).
+
+Fixed rules tied both models. These pilots demonstrate information transfer and question selection in known synthetic structures. The three seeds share test cases; count each test set once.
+
+## The thinking loop and embedded models
+
+In [Nectere 2](https://nectere.fyi/#loop), a thinking loop (`TurnLoop`) runs after every model turn and on five non-turn triggers without calling an external model. Cogitamus supplies `cogitamus-local-linear/v1` (`internal/turnloop/collective/cogitamus.go`), a frozen linear evaluator over 27 bounded inputs inside a 2 ms timeout. It suggests yielding or tapering when sigmoid reaches 0.55; any error, panic, timeout, NaN, or low confidence falls back to deterministic rules. Advice never grants authority. Nectere checks the live lease and the scope again before each action, and the owner epoch and fence too when an action starts a worker. See [Cogitamus in the thinking loop](https://cogitamus.fyi/engineering.html#loop).
+
+Nectere 2.5.2 embeds 17 `.f32` Cogitamus models totalling 365,486 bytes: 16 files in `internal/cogitamus` (333,230 bytes) plus `cogitamus/meaning/intent.f32` (32,256 bytes). The newest Cogitamus tag is v0.1.0. Catena 1.0.1 pins the earlier commit `7d761d0f`.
+
+## Reproduce
+
+[Follow the lab guide](https://github.com/WillBeebe/cogitamus/tree/main/lab) to train fresh models, verify signed messages, and repeat the comparisons locally. The script uses Go 1.27+, a C compiler, Bash, and uv. No service keys, hosted models, or cloud allocation are needed.
+
+## Related projects
+
+[Fari](https://fari.fyi/) carries the signed examples (`fari/wire/stream`) and compiles pure policies. [Nexum](https://nexum.fyi/) supplies identities and verifiable leases. [Nectere](https://nectere.fyi/) embeds the runtime thinking loop and models. [Memoria](https://fari.fyi/memoria/) stores advisory count snapshots, and [Eventum](https://eventum.fyi/) provides durable orchestration.
+
+Explore the wider [Catena](https://catena.fyi/) collection ([overview](https://catena.fyi/#collection), [engineering](https://catena.fyi/engineering.html)), including [Comlink](https://comlink.fyi/) for private calls, [Fides](https://fides.fyi/) for worker records, [Fabrica](https://fabrica.fyi/) for compute reservations, [Speculum](https://speculum.fyi/) for independent builds and workspace checkpoints, and [Vestigium](https://vestigium.fyi/) for tracking stale conclusions.
+</code></pre>
+      <p class="small mut gap-s"><a href="./agents.md">Open it as plain text</a></p>
+    </details>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="w">
+    <p class="foot-me">Cogitamus</p>
+    <ul><li><a href="./engineering.html">Engineering</a></li><li><a href="./agents.md">Agent brief</a></li><li><a href="https://github.com/WillBeebe/cogitamus">GitHub</a></li><li><a href="https://catena.fyi/">Catena</a></li><li><a href="https://nectere.fyi/">Nectere</a></li><li><a href="https://fari.fyi/">Fari</a></li><li><a href="https://comlink.fyi/">Comlink</a></li><li><a href="https://nexum.fyi/">Nexum</a></li><li><a href="https://fari.fyi/memoria/">Memoria</a></li><li><a href="https://eventum.fyi/">Eventum</a></li><li><a href="https://fides.fyi/">Fides</a></li><li><a href="https://fabrica.fyi/">Fabrica</a></li><li><a href="https://speculum.fyi/">Speculum</a></li><li><a href="https://vestigium.fyi/">Vestigium</a></li></ul>
+    <p class="foot-note">Cogitamus is part of Catena 1.0.1. It’s experimental. Nobody outside the project has audited its security yet, and the two-person pilot hasn’t happened.</p>
+  </div>
+</footer>
+<script src="./ecosystem.js" defer></script>
+<script src="./identity.js" defer></script>
+<script src="./site.js" defer></script>
+</body>
+</html>

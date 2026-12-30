@@ -1,6 +1,6 @@
 # AGENTS.md — `catena-docs`
 
-`catena-docs` (`github.com/WillBeebe/catena-docs`) archives long-form documentation, historical plans, and audit logs split out of active Catena leaf repositories.
+`catena-docs` (`github.com/WillBeebe/catena-docs`) hosts public guides, independent website modules, historical plans, and audit logs split out of active Catena leaf repositories.
 
 ## Rules
 

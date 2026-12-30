@@ -1,6 +1,6 @@
 # Catena Docs
 
-Archived long-form documentation, historical phase plans/runs, and audit records migrated out of active [Catena](https://github.com/WillBeebe/catena) leaf repositories. Active CI-pinned documents, release-bundled guides, root READMEs/AGENTS/ROADMAPs, and site-linked references remain in their respective code repositories.
+Public guides, websites, design notes and historical records from the [Catena](https://github.com/WillBeebe/catena) ecosystem. Start with the [guide index](GUIDES.md) or the [website inventory](sites/README.md). Product contracts, test fixtures, release bundles and root project instructions stay with the code. Legacy guide paths link here so existing bookmarks still work.
 
 > [!NOTE]
 > Relative links inside archived files refer to paths in their originating repository unless otherwise updated.
@@ -25,11 +25,11 @@ Archived long-form documentation, historical phase plans/runs, and audit records
 ## Exclusions & Pending Migrations
 
 - **`origin-comlink/docs`:** Excluded — `WillBeebe/origin-comlink` is a private repository and `catena-docs` is public.
-- **`eventum/docs`:** Deferred until the in-flight Eventumd swarm in `WillBeebe/eventum` completes.
+- **`eventum/docs`:** Retained with Eventum: its [task plan](https://github.com/WillBeebe/eventum/blob/main/plan/tasks.json) references all seven documents as specifications or owned evidence.
 
 ## Sites
 
-[`sites/`](sites/README.md) holds the Catena websites served from this repository.
+[`sites/`](sites/README.md) lists deployed websites and migrations awaiting cutover.
 
 ## License
 
